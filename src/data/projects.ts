@@ -22,9 +22,9 @@ import CardRescueConnect1 from "../assets/images/card-rescue-connect1.webp";
 import CardRescueConnect2 from "../assets/images/card-rescue-connect2.webp";
 import CardRescueConnect3 from "../assets/images/card-rescue-connect3.webp";
 
-// import CardPortfolioFullstack1 from "../assets/images/card-portfolio-fullstack1.webp";
-// import CardPortfolioFullstack2 from "../assets/images/card-portfolio-fullstack2.webp";
-// import CardPortfolioFullstack3 from "../assets/images/card-portfolio-fullstack3.webp";
+import CardPortfolioFullstack1 from "../assets/images/card-portfolio-fullstack1.webp";
+import CardPortfolioFullstack2 from "../assets/images/card-portfolio-fullstack2.webp";
+import CardPortfolioFullstack3 from "../assets/images/card-portfolio-fullstack3.webp";
 
 import { TFunction } from "i18next";
 
@@ -132,30 +132,30 @@ const getProjects = (t: TFunction) => [
     github: "https://github.com/emmanuel-cruz-dev/rescue-connect",
     highlighted: false,
   },
-  // {
-  //   id: 8,
-  //   title: "Emmanuel Cruz | Portfolio Full Stack",
-  //   description: t("sections.projects.portfolioFullStack"),
-  //   img1: CardPortfolioFullstack1,
-  //   img2: CardPortfolioFullstack2,
-  //   img3: CardPortfolioFullstack3,
-  //   flyer: "language",
-  //   technologies: [
-  //     "Next.js",
-  //     "TypeScript",
-  //     "Tailwind CSS",
-  //     "Shadcn UI",
-  //     "Motion",
-  //     "React-Hook-Form",
-  //     "Zod",
-  //     "Zustand",
-  //     "next-intl",
-  //     "Supabase",
-  //   ],
-  //   link: "https://emmanuel-cruz-dev.vercel.app",
-  //   github: "https://github.com/emmanuel-cruz-dev/portfolio-fullstack",
-  //   highlighted: true,
-  // },
+  {
+    id: 8,
+    title: "Emmanuel Cruz | Portfolio Full Stack",
+    description: t("sections.projects.portfolioFullStack"),
+    img1: CardPortfolioFullstack1,
+    img2: CardPortfolioFullstack2,
+    img3: CardPortfolioFullstack3,
+    flyer: "language",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Shadcn UI",
+      "Motion",
+      "React-Hook-Form",
+      "Zod",
+      "Zustand",
+      "next-intl",
+      "Supabase",
+    ],
+    link: "https://emmanuel-cruz-dev.vercel.app",
+    github: "https://github.com/emmanuel-cruz-dev/portfolio-fullstack",
+    highlighted: true,
+  },
 ];
 
 export default getProjects;
